@@ -42,7 +42,7 @@
       <FileName>Model\AdminsList.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Model.BaseEntity" Collapsed="true">
+  <Class Name="Model.BaseEntity">
     <Position X="15.25" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgA=</HashCode>
@@ -56,14 +56,14 @@
       <FileName>Model\CitiesList.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Model.City" Collapsed="true">
+  <Class Name="Model.City">
     <Position X="14" Y="1.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAgAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Model\City.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Model.Course" Collapsed="true">
+  <Class Name="Model.Course">
     <Position X="16.25" Y="1.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>gACAAAAAAAAgAAAAIAAAAAAAAAAAAAAAAAAAAIAAgAA=</HashCode>
@@ -105,7 +105,7 @@
       <FileName>Model\LessonsList.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Model.Person" Collapsed="true">
+  <Class Name="Model.Person">
     <Position X="20.75" Y="1.75" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAEAUAAAAJAAYAIAEAACAgAAEAIAgBhAAIAKgAABAg=</HashCode>
@@ -154,7 +154,7 @@
       <FileName>Model\SemestersList.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Model.Student" Collapsed="true">
+  <Class Name="Model.Student">
     <Position X="23" Y="3.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>BCAKAABAAAAAQAAAAAABAAAAAQAAAEAAAAAAAAAgACA=</HashCode>

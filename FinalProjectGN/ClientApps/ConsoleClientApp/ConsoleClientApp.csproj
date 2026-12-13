@@ -90,15 +90,29 @@
     <Compile Include="Model\UsersList.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ViewModel\AcademicRankDB.cs" />
+    <Compile Include="ViewModel\AcademicYearDB.cs" />
+    <Compile Include="ViewModel\AdminDB.cs" />
+    <Compile Include="ViewModel\BaseDB.cs" />
+    <Compile Include="ViewModel\CityDB.cs" />
+    <Compile Include="ViewModel\CourseDB.cs" />
+    <Compile Include="ViewModel\DegreeDB.cs" />
+    <Compile Include="ViewModel\LessonDB.cs" />
+    <Compile Include="ViewModel\PersonDB.cs" />
+    <Compile Include="ViewModel\RoleDB.cs" />
+    <Compile Include="ViewModel\SemesterDB.cs" />
+    <Compile Include="ViewModel\SemesterInAYearDB.cs" />
+    <Compile Include="ViewModel\StudentDB.cs" />
+    <Compile Include="ViewModel\StudentStatusDB.cs" />
+    <Compile Include="ViewModel\TeacherDB.cs" />
+    <Compile Include="ViewModel\UserDB.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
     <None Include="App_Data\.gitkeep" />
     <None Include="Model\MyUML.cd" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="ViewModel\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <Content Include="Queries\CreateCampusScript.sql" />
     <Content Include="Queries\DeleteCampusTablesScript.sql" />
