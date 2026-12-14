@@ -111,6 +111,7 @@
     <None Include="App.config" />
     <None Include="App_Data\.gitkeep" />
     <None Include="Model\MyUML.cd" />
+    <None Include="ViewModel\ViewModelUML.cd" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
